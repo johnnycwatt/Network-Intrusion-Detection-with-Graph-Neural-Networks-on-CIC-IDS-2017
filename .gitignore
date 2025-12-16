@@ -1,0 +1,10 @@
+/data
+results/graphs/
+results/graphs/*.pt
+models/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+venv/
+.env/
